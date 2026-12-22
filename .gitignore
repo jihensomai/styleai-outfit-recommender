@@ -1,0 +1,49 @@
+# --- Données personnelles : jamais dans Git ---
+data/
+*.jpg
+*.jpeg
+*.png
+*.webp
+*.heic
+!docs/maquette/*.png
+!docs/maquette/*.jpg
+
+# --- Poids de modèles et jeux de données ---
+*.pt
+*.pth
+*.bin
+*.safetensors
+*.onnx
+*.ckpt
+*.npy
+*.npz
+models/
+polyvore*/
+.cache/
+
+# --- Secrets ---
+.env
+.env.*
+!.env.example
+
+# --- Python ---
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.ipynb_checkpoints/
+*.egg-info/
+
+# --- Node ---
+node_modules/
+dist/
+.vite/
+
+# --- Éditeurs / OS ---
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
